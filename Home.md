@@ -6,10 +6,10 @@
 
 ## Useful Troubleshooting Links:
 
-https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/61
-https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/54
-https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/52
-https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/48
-https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/36
-https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/11
-https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/18
+https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/61   
+https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/54   
+https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/52   
+https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/48   
+https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/36   
+https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/11   
+https://github.com/HyperledgerHandsOn/trade-finance-logistics/issues/18   
